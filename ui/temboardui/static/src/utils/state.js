@@ -21,4 +21,14 @@ function stateBgClass(state) {
   return classes;
 }
 
-export { stateBgClass, stateBorderClass };
+function stateIcon(state) {
+  if (state == "WARNING") {
+    return "fa-warning";
+  }
+  if (state == "CRITICAL") {
+    return "fa-bolt";
+  }
+  return "fa-check";
+}
+
+export { stateBgClass, stateBorderClass, stateIcon };
